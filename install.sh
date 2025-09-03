@@ -17,6 +17,7 @@ declare -A FILES_TO_SYMLINK=(
     ["quickshell"]="$HOME/.config/quickshell"
     ["eww"]="$HOME/.config/eww"
     ["niri"]="$HOME/.config/niri"
+    ["ignis"]="$HOME/.config/ignis"
 
     ["scripts"]="$HOME/scripts"
 
