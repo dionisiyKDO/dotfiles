@@ -10,7 +10,15 @@ QtObject {
 
     property string wallpaperFolder: "/home/dionisiy/Pictures/SFW"
     property string favoriteWallpaper: "/home/dionisiy/Pictures/Wallpapers/SFW/fav.png"
-    property string currentWallpaper: "/home/dionisiy/Pictures/Wallpapers/SFW/wallhaven-5gj8w9_1920x1080.png"
+    property string currentWallpaper: "/home/dionisiy/Pictures/Wallpapers/SFW/wallhaven-lymr3r_1920x1080.png"  
+    // wallhaven-jx769q_1920x1080.png
+    // wallhaven-5gj8w9_1920x1080.png
+    
+    // wallhaven-o58k9m_1920x1080.png
+    // wallhaven-gpe8d3_1920x1080.png
+    // 131586079_p0.png - needs downscaling
+    // wallhaven-6lqvql_1920x1080
+    // wallhaven-43vgyn_1920x1080
 
     // function loadSettings() {
     //     let wc = settings.value("weatherCity", "Dinslaken");
