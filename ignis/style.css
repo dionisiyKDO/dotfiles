@@ -1,7 +1,9 @@
 :root {
-	font-family: Roboto;
+	all: unset;
+    font-family: Roboto;
 	line-height: 1.5;
 	font-weight: 400;
+    
 }
 
 :root {
@@ -54,7 +56,7 @@
 
 
 * {
-    font-size: 13px;
+    font-size: 12px;
     /* font-family: "Roboto"; */
 
     background-color: var(--background);
@@ -62,13 +64,57 @@
 }
 
 .bar {
-    margin-left: 0.5rem;
-    margin-right: 0.5rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+
+    min-height: 25px;
+    
 
     margin-top: -0.3rem;
     margin-bottom: -0.3rem;
 }
 
+.hide {
+    background-color: var(--background);
+    color: var(--background);
+}
+
 .title_label, .separ_label, .keymap_label {
     font-weight: bold;
+}
+
+
+
+/* Horizontal volume slider */
+scale {
+    min-width: 80px;
+    min-height: 8px;
+}
+
+/* Bar background */
+scale trough {
+    background: var(--input);
+    border: 0px solid var(--border);
+    min-height: 6px;
+}
+
+/* Filled portion */
+scale trough highlight {
+    background: var(--primary);
+    border: 0px solid var(--border);
+    border-radius: 4px;
+}
+
+/* Knob (draggable handle) */
+scale slider {
+    background: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    min-width: 1px;
+    min-height: 1px;
+}
+
+/* Optional marks/ticks if you ever use them */
+scale mark {
+    background: var(--card-foreground);
 }
